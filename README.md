@@ -162,3 +162,16 @@ This project was developed as part of the Big Data Systems course at Rivier Univ
 ## Disclaimer
 
 This project is developed for academic and educational purposes.
+
+## Dataset License and Attribution
+
+Chen, D. (2015). Online Retail [Dataset].
+UCI Machine Learning Repository.
+https://doi.org/10.24432/C5BW33
+
+The original dataset is licensed under Creative Commons
+Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+The dataset was cleaned, transformed, filtered, and
+aggregated for academic analysis and product recommendations.
