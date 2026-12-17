@@ -7,7 +7,7 @@
 - Course: COMP-670 – Big Data Systems
 - Semester: Fall 2026
 - Professor: Dr. Bhumip Khasnabish
-- Team Members: OM and Moin
+- Team Members: OM PATEL and MOIN SHAIK
 - Project Duration: 6 Weeks
 
 ## Project Overview
